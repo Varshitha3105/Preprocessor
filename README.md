@@ -39,6 +39,10 @@ Run the executable:
 
 The program processes the input file and generates the preprocessed output.
 
+For output of the input file:
+gcc -x c output.i -o final
+./final
+
 Learning Outcomes
 
 * Understanding the working principle of a C preprocessor.
